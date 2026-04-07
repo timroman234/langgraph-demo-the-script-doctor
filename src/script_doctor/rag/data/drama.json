@@ -1,0 +1,26 @@
+{
+  "genre": "drama",
+  "title": "Drama Screenplay Style Guide",
+  "sections": [
+    {
+      "title": "DRAMA - Character Development",
+      "content": "Drama is character. Every scene should reveal or change character:\n\nWANT vs NEED: Characters pursue external goals (want) while unconsciously needing internal growth (need). The gap creates drama.\n\nFLAWS: Protagonists need significant flaws that drive the conflict. Perfect characters are boring.\n\nCONTRADICTIONS: Real people contain multitudes. The loving father who can't express emotion. The honest woman who tells one devastating lie.\n\nCHANGE: Character arcs require transformation. Show who they are at start, pressure them, show who they become.\n\nBACKSTORY: Reveal history through behavior and dialogue, not exposition dumps."
+    },
+    {
+      "title": "DRAMA - Subtext & Dialogue",
+      "content": "Great dramatic dialogue operates on multiple levels:\n\nSUBTEXT: What characters really mean versus what they say. 'I'm fine' while clearly not fine.\n\nAVOIDANCE: Characters dodge difficult topics, talk around the elephant in the room.\n\nOBLIQUE CONFLICT: Arguments about dishes are really about respect. Surface disagreements mask deeper wounds.\n\nLISTENING: Show how characters hear each other (or don't). Reactions in parentheticals.\n\nSILENCE: What's not said. Pauses. Loaded looks. 'She doesn't answer. The silence says everything.'\n\nMONOLOGUES: Earn them. Big speeches need buildup and should reveal character."
+    },
+    {
+      "title": "DRAMA - Emotional Beats",
+      "content": "Structure emotional moments carefully:\n\nBUILD: Escalate tension gradually. Don't peak too early.\n\nBREATHING ROOM: After intense scenes, give audience (and characters) moments to process.\n\nCONTRAST: Joy makes sorrow hit harder. Calm before the storm.\n\nCATHARSIS: Emotional release after sustained tension. The confrontation, the confession, the breakdown.\n\nSPECIFICITY: Concrete details land harder than abstractions. Not 'he was sad' but 'he stared at her empty chair.'\n\nRESTRAINT: Sometimes less is more. A single tear, not a sob. The hand that almost touches but doesn't."
+    },
+    {
+      "title": "DRAMA - Conflict Architecture",
+      "content": "Drama requires conflict at every level:\n\nINTERNAL: Character versus self. Guilt, desire, fear, divided loyalties.\n\nINTERPERSONAL: Character versus character. Opposing goals, values, or needs.\n\nSOCIETAL: Character versus system. Institutions, expectations, injustice.\n\nESCALATION: Conflict should build. Raise stakes, complicate problems, close escape routes.\n\nCHOICES: Put characters in impossible situations. Both options have costs.\n\nCONSEQUENCES: Actions must have weight. Decisions stick."
+    },
+    {
+      "title": "DRAMA - Visual Storytelling",
+      "content": "Show the internal through external:\n\nBEHAVIOR: Actions reveal character. A person who always arrives early. Someone who never makes eye contact.\n\nENVIRONMENT: Spaces reflect inner states. The immaculate apartment of a control freak. The chaos of a troubled mind.\n\nOBJECTS: Significant props carry meaning. The wedding ring taken on and off. The photograph faced down.\n\nBODY LANGUAGE: Describe posture, gesture, physical tension in action lines.\n\nWEATHER/LIGHT: Use environment to underscore mood - but don't be heavy-handed.\n\nSYMBOLISM: Visual motifs that recur with evolving meaning."
+    }
+  ]
+}

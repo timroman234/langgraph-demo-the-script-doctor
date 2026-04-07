@@ -1,0 +1,26 @@
+{
+  "genre": "noir",
+  "title": "Film Noir Screenplay Style Guide",
+  "sections": [
+    {
+      "title": "FILM NOIR - Visual Language",
+      "content": "Film noir is defined by its visual poetry of shadows and light. In your screenplay, describe settings that emphasize:\n\n- HIGH CONTRAST lighting: pools of light in darkness, venetian blind shadows, neon reflections on wet pavement\n- URBAN DECAY: rain-slicked streets, seedy bars, cramped offices with frosted glass doors\n- CLAUSTROPHOBIC framing: tight spaces, characters hemmed in by architecture\n- NIGHT SCENES: the majority of noir takes place after dark\n- WEATHER as mood: rain, fog, smoke - the atmosphere is thick and oppressive\n\nAction lines should paint these visuals vividly but economically. Every shadow tells a story."
+    },
+    {
+      "title": "FILM NOIR - Character Archetypes",
+      "content": "Noir characters exist in moral gray zones. Key archetypes:\n\nTHE PROTAGONIST: World-weary, cynical, often a detective or everyman drawn into trouble. They've seen too much. Their narration (if used) should be sardonic and philosophical.\n\nTHE FEMME FATALE: Mysterious, seductive, dangerous. She has her own agenda. Never fully reveal her motivations until the climax. She speaks in double meanings.\n\nTHE HEAVY: Muscle for hire, corrupt cop, or mob enforcer. Physical menace described in action lines.\n\nTHE PATSY: Someone being used, often the protagonist themselves. Dramatic irony when audience knows before character.\n\nAll characters should feel trapped by circumstance, past mistakes, or their own desires."
+    },
+    {
+      "title": "FILM NOIR - Dialogue Conventions",
+      "content": "Noir dialogue is spare, hardboiled, and loaded with subtext:\n\n- SHORT SENTENCES: Characters don't explain. They imply.\n- SLANG & PERIOD LANGUAGE: 'dame', 'gat', 'take a powder' - but don't overdo it\n- METAPHOR: 'She had legs that went all the way up and kept going'\n- THREATS delivered casually: violence is matter-of-fact\n- DOUBLE MEANINGS: every line can mean two things\n- PHILOSOPHICAL ASIDES: characters muse on fate, morality, death\n\nAvoid:\n- Long explanatory speeches\n- Characters saying exactly what they mean\n- Happy small talk"
+    },
+    {
+      "title": "FILM NOIR - Narrative Structure",
+      "content": "Classic noir structure often includes:\n\nFLASHBACK FRAMING: Story told in retrospect, often by protagonist reflecting on how it all went wrong. Creates doom-laden atmosphere from the start.\n\nVOICEOVER NARRATION: Interior monologue reveals true feelings versus spoken lies. Poetic, philosophical.\n\nTWISTED PLOT: Nothing is what it seems. Trust no one. Reveals should recontextualize earlier scenes.\n\nDOOMED ROMANCE: Love is a trap. Passion leads to destruction.\n\nDOWNBEAT ENDING: Justice may be served, but at terrible cost. Pyrrhic victories. The hero walks away damaged."
+    },
+    {
+      "title": "FILM NOIR - Pacing & Tension",
+      "content": "Noir builds dread through pacing:\n\n- SLOW BURN: Let tension simmer. Long pauses described in action.\n- SUDDEN VIOLENCE: When it erupts, it's quick and brutal. Brief action lines.\n- QUIET MENACE: The most dangerous characters speak softly.\n- WAITING: Characters stake out, sit in dark rooms, watch and wait.\n- TICKING CLOCK: Deadlines, threats, someone's coming...\n\nAlternate between languid atmosphere and sharp bursts of action."
+    }
+  ]
+}

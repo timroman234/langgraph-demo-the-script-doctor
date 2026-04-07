@@ -1,0 +1,26 @@
+{
+  "genre": "thriller",
+  "title": "Thriller Screenplay Style Guide",
+  "sections": [
+    {
+      "title": "THRILLER - Building Tension",
+      "content": "Tension is the thriller's currency. Build it through:\n\nDRAMATIC IRONY: Audience knows danger the character doesn't. The killer in the closet.\n\nTICKING CLOCKS: Deadlines create urgency. Bombs, ultimatums, races against time.\n\nCONFINED SPACES: Limit escape options. Trapped in a house, a plane, a situation.\n\nINFORMATION CONTROL: What characters know vs. don't know vs. think they know.\n\nFALSE SECURITY: Moments of calm before terror. The relief that precedes the next threat.\n\nSLOW REVEAL: Parceling out horrifying truths piece by piece."
+    },
+    {
+      "title": "THRILLER - Pacing Techniques",
+      "content": "Control rhythm for maximum impact:\n\nVARIATION: Alternate between frenetic action and creeping dread. Both tire if sustained.\n\nBREATHLESS SEQUENCES: Short sentences. Fragments. Quick cuts implied in action lines.\n\nSLOW BURN: Extended tension without release. The footsteps getting closer. Waiting, waiting...\n\nSET PIECES: Big sequences that deliver on built-up tension. Plan these as centerpieces.\n\nCLIFFHANGERS: End scenes on questions, revelations, or danger.\n\nMOMENTUM: Once the thriller engine starts, keep it moving. Dead spots kill tension."
+    },
+    {
+      "title": "THRILLER - Stakes & Danger",
+      "content": "What's at risk defines the thriller:\n\nESCALATING STAKES: Start with one life, expand to many. Personal becomes global.\n\nTANGIBLE THREATS: Specific dangers are scarier than vague ones. The assassin has a face.\n\nVULNERABILITY: Strip away safety nets. No phone, no help coming, no easy exits.\n\nCOMPETENT ANTAGONISTS: Villains should be formidable. Lucky survival cheapens victory.\n\nCOSTS: Actions should have consequences. Escapes require sacrifice.\n\nDEATH SHOULD FEEL POSSIBLE: Even if the hero survives, the audience must believe they might not."
+    },
+    {
+      "title": "THRILLER - Reveals & Twists",
+      "content": "Managing information for impact:\n\nFAIR PLAY: Twists should be surprising but make sense in retrospect. Plant clues.\n\nRED HERRINGS: Misdirect attention to wrong suspects or explanations. But make them plausible.\n\nREVEAL TIMING: Too early loses impact, too late feels like a cheat. Find the perfect moment.\n\nRECONTEXTUALIZATION: The best twists make audiences reinterpret everything they've seen.\n\nMULTIPLE REVERSALS: Layer surprises. The reveal has a reveal.\n\nEMOTIONAL TWISTS: Not just plot mechanics - twists should land emotionally. Betrayals hurt."
+    },
+    {
+      "title": "THRILLER - Psychological Elements",
+      "content": "Mind games and paranoia:\n\nTRUST: Who can the protagonist trust? Seed doubt about allies.\n\nGASLIGHTING: Reality questioned. 'Did I really see that? Am I going crazy?'\n\nUNRELIABLE PERSPECTIVE: Limited POV creates uncertainty. Only show what protagonist knows.\n\nPARANOIA: The feeling of being watched, hunted, manipulated.\n\nPATTERN RECOGNITION: Protagonist (and audience) looking for meaning in chaos.\n\nTHE REVEAL OF MOTIVE: Why is this happening? The answer should be satisfying and disturbing."
+    }
+  ]
+}

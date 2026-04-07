@@ -1,0 +1,26 @@
+{
+  "genre": "comedy",
+  "title": "Comedy Screenplay Style Guide",
+  "sections": [
+    {
+      "title": "COMEDY - Timing & Rhythm",
+      "content": "Comedy lives and dies by timing. In screenplay format:\n\nBEATS: Use 'beat' or '(beat)' sparingly but strategically before punchlines. The pause is where the laugh lives.\n\nPACING: Quick exchanges for verbal comedy, longer setups for physical gags. Read your dialogue aloud.\n\nRULE OF THREE: Setup, reinforcement, subversion. The third instance breaks the pattern for laughs.\n\nESCALATION: Each joke in a sequence should top the last. Build to the biggest laugh.\n\nCOMIC PAUSE: Describe moments where characters process absurdity. 'John stares. And stares. And keeps staring.'"
+    },
+    {
+      "title": "COMEDY - Dialogue Techniques",
+      "content": "Comic dialogue strategies:\n\nMISMATCH: Characters talking past each other, different conversations happening simultaneously.\n\nECHOING: Repeating lines in new contexts for callback humor.\n\nUNDERSTATEMENT: Massive events described casually. 'So the building exploded. Anyway—'\n\nOVERSTATEMENT: Trivial matters treated with life-or-death seriousness.\n\nRAPIRE WIT: Quick back-and-forth insults or banter. Keep dialogue lines SHORT.\n\nSPECIFICITY: 'A fish' is not funny. 'A three-legged halibut named Gerald' is funnier."
+    },
+    {
+      "title": "COMEDY - Physical Comedy",
+      "content": "Describing physical comedy in action lines:\n\nCLARITY: The reader must visualize the gag. Break down complex physical sequences beat by beat.\n\nVERB CHOICE: Strong, specific verbs. Not 'falls' but 'FACEPLANTS', 'CARTWHEELS', 'BELLY-FLOPS'.\n\nREACTION SHOTS: Comedy is in the reaction. 'Sarah's jaw drops.' 'Mike slowly turns, horrified.'\n\nPROPS: Physical comedy often needs setup. Introduce the banana peel before the slip.\n\nESCALATION: Disaster should compound. One thing goes wrong, then three more.\n\nCAPS for emphasis: 'John SLAMS into the door. The door DOESN'T OPEN. He SLAMS again. Still nothing.'"
+    },
+    {
+      "title": "COMEDY - Character Comedy",
+      "content": "Comedy characters need:\n\nCLEAR FLAWS: Vanity, obliviousness, cowardice - exaggerated traits that drive comic situations.\n\nCONTRADICTIONS: The health nut who secretly binges junk food. The tough guy scared of spiders.\n\nCOMMITMENT: Characters must fully believe in their absurd positions. No winking at the camera.\n\nSTRAIGHT MAN: Someone to react to the chaos. Often the audience surrogate.\n\nFISH OUT OF WATER: Put characters in situations where their personality guarantees conflict.\n\nOBLIVIOUSNESS: Characters unaware of what's obvious to everyone else."
+    },
+    {
+      "title": "COMEDY - Setup & Payoff",
+      "content": "The architecture of jokes:\n\nSETUP: Plant information early without signaling it's important. The gun above the fireplace.\n\nMISDIRECTION: Lead the audience to expect one outcome while setting up another.\n\nCALLBACK: Return to earlier elements with new meaning. The further apart setup and payoff, the bigger the laugh.\n\nRUNNING GAGS: Repeat with variation. Each instance should add something new.\n\nBUTTON: End scenes on laughs when possible. The final line should land.\n\nTOPPER: If you have a good joke, see if there's an even better one to follow."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[project]
+name = "the-script-doctor"
+version = "0.1.0"
+description = "Educational glass-box application teaching LangGraph internals through screenplay revision"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langgraph>=0.2.0",
+    "langchain>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "langchain-community>=0.3.0",
+    "langchain-chroma>=0.2.0",
+    "chromadb>=0.5.0",
+    "streamlit>=1.40.0",
+    "streamlit-mermaid>=0.2.0",
+    "python-dotenv>=1.0.0",
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
